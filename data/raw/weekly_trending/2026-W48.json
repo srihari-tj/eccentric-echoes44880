@@ -1,6 +1,6 @@
 {
   "week": "2026-W48",
-  "captured_at": "2026-11-28T23:44:36.131Z",
+  "captured_at": "2026-11-29T15:29:09.542Z",
   "overall": [
     {
       "owner": "backnotprop",
@@ -306,10 +306,6 @@
       {
         "owner": "aquasecurity",
         "repo": "trivy"
-      },
-      {
-        "owner": "misakano7545",
-        "repo": "workbuddy2api-panel"
       }
     ],
     "rust": [
