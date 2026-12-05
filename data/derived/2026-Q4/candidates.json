@@ -28,6 +28,10 @@
     "repo": "claude-seo"
   },
   {
+    "owner": "Akshayykadam",
+    "repo": "PixelBoard"
+  },
+  {
     "owner": "Alishahryar1",
     "repo": "free-claude-code"
   },
@@ -38,6 +42,10 @@
   {
     "owner": "Anil-matcha",
     "repo": "Open-Generative-AI"
+  },
+  {
+    "owner": "AntennaPod",
+    "repo": "AntennaPod"
   },
   {
     "owner": "Anuken",
@@ -66,6 +74,14 @@
   {
     "owner": "Automattic",
     "repo": "harper"
+  },
+  {
+    "owner": "Automattic",
+    "repo": "jetpack"
+  },
+  {
+    "owner": "Automattic",
+    "repo": "woocommerce-payments"
   },
   {
     "owner": "Autumn-27",
@@ -114,6 +130,10 @@
   {
     "owner": "ClickHouse",
     "repo": "ClickHouse"
+  },
+  {
+    "owner": "CloakHQ",
+    "repo": "CloakBrowser"
   },
   {
     "owner": "CocoaPods",
@@ -176,6 +196,10 @@
     "repo": "dependency-track"
   },
   {
+    "owner": "DeusData",
+    "repo": "codebase-memory-mcp"
+  },
+  {
     "owner": "Dev4Mod",
     "repo": "WaEnhancer"
   },
@@ -202,6 +226,10 @@
   {
     "owner": "DuarteSantos8",
     "repo": "openGym"
+  },
+  {
+    "owner": "EchoMusicApp",
+    "repo": "Echo-Music"
   },
   {
     "owner": "EchoStretch",
@@ -234,6 +262,10 @@
   {
     "owner": "FasterXML",
     "repo": "jackson-databind"
+  },
+  {
+    "owner": "FiloSottile",
+    "repo": "age"
   },
   {
     "owner": "Fincept-Corporation",
@@ -284,6 +316,10 @@
     "repo": "modern-web-guidance-src"
   },
   {
+    "owner": "GopeedLab",
+    "repo": "gopeed"
+  },
+  {
     "owner": "Graphify-Labs",
     "repo": "graphify"
   },
@@ -312,6 +348,10 @@
     "repo": "Shipwright"
   },
   {
+    "owner": "Helldez",
+    "repo": "BigMoeOnEdge"
+  },
+  {
     "owner": "HiEventsDev",
     "repo": "Hi.Events"
   },
@@ -336,12 +376,24 @@
     "repo": "Nova-Proxy"
   },
   {
+    "owner": "Infisical",
+    "repo": "infisical"
+  },
+  {
+    "owner": "InterceptSuite",
+    "repo": "ProxyBridge"
+  },
+  {
     "owner": "InvoicePlane",
     "repo": "InvoicePlane"
   },
   {
     "owner": "JayWebtech",
     "repo": "autoshorts"
+  },
+  {
+    "owner": "JetBrains",
+    "repo": "kotlin"
   },
   {
     "owner": "JetBrains",
@@ -376,8 +428,16 @@
     "repo": "jasna"
   },
   {
+    "owner": "Kyant0",
+    "repo": "AndroidLiquidGlass"
+  },
+  {
     "owner": "LSPosed",
     "repo": "LSPosed"
+  },
+  {
+    "owner": "LUC4N3X",
+    "repo": "Levyra-deepsound"
   },
   {
     "owner": "LaurieWired",
@@ -456,8 +516,16 @@
     "repo": "AIStudio2API"
   },
   {
+    "owner": "ManimCommunity",
+    "repo": "manim"
+  },
+  {
     "owner": "MariaDB",
     "repo": "server"
+  },
+  {
+    "owner": "Marker-Inc-Korea",
+    "repo": "AutoRAG"
   },
   {
     "owner": "Mbed-TLS",
@@ -520,6 +588,10 @@
     "repo": "cuda-rust"
   },
   {
+    "owner": "NVIDIA",
+    "repo": "cutlass"
+  },
+  {
     "owner": "NapNeko",
     "repo": "NapCatQQ"
   },
@@ -532,8 +604,16 @@
     "repo": "ghidra"
   },
   {
+    "owner": "NdoleStudio",
+    "repo": "httpsms"
+  },
+  {
     "owner": "Neet-Nestor",
     "repo": "Telegram-Media-Downloader"
+  },
+  {
+    "owner": "NihilDigit",
+    "repo": "piko"
   },
   {
     "owner": "NoRain211",
@@ -546,6 +626,10 @@
   {
     "owner": "Nutlope",
     "repo": "hallmark"
+  },
+  {
+    "owner": "OpenAPITools",
+    "repo": "openapi-generator"
   },
   {
     "owner": "OpenCut-app",
@@ -576,6 +660,10 @@
     "repo": "Agent-Reach"
   },
   {
+    "owner": "PaulWoitaschek",
+    "repo": "Voice"
+  },
+  {
     "owner": "Paymenter",
     "repo": "Paymenter"
   },
@@ -586,6 +674,10 @@
   {
     "owner": "PostHog",
     "repo": "posthog"
+  },
+  {
+    "owner": "ProdigyV21",
+    "repo": "ARVIO"
   },
   {
     "owner": "Pumpkin-MC",
@@ -640,6 +732,10 @@
     "repo": "selenium"
   },
   {
+    "owner": "SerenityOS",
+    "repo": "serenity"
+  },
+  {
     "owner": "ShawnPana",
     "repo": "phone-harness"
   },
@@ -690,6 +786,10 @@
   {
     "owner": "TecharoHQ",
     "repo": "anubis"
+  },
+  {
+    "owner": "TelegramMessenger",
+    "repo": "Telegram-Android"
   },
   {
     "owner": "Tencent",
@@ -760,8 +860,20 @@
     "repo": "Vita3K"
   },
   {
+    "owner": "VoltAgent",
+    "repo": "awesome-design-md"
+  },
+  {
     "owner": "WerWolv",
     "repo": "ImHex"
+  },
+  {
+    "owner": "WhiskeySockets",
+    "repo": "Baileys"
+  },
+  {
+    "owner": "WhiteTowerAI",
+    "repo": "ohmygame"
   },
   {
     "owner": "WordPress",
@@ -774,6 +886,10 @@
   {
     "owner": "WordPress",
     "repo": "wordpress-develop"
+  },
+  {
+    "owner": "XiaoYouChR",
+    "repo": "Ghost-Downloader-3"
   },
   {
     "owner": "Yokimitsuro",
@@ -860,12 +976,20 @@
     "repo": "Hail"
   },
   {
+    "owner": "ajeetdsouza",
+    "repo": "zoxide"
+  },
+  {
     "owner": "akitaonrails",
     "repo": "ai-memory"
   },
   {
     "owner": "aleixrodriala",
     "repo": "newtube"
+  },
+  {
+    "owner": "alexgreensh",
+    "repo": "anidoodle"
   },
   {
     "owner": "alibaba",
@@ -878,6 +1002,10 @@
   {
     "owner": "alibaba",
     "repo": "open-code-review"
+  },
+  {
+    "owner": "alibaba",
+    "repo": "spring-ai-alibaba"
   },
   {
     "owner": "alirezarezvani",
@@ -921,6 +1049,10 @@
   },
   {
     "owner": "anthropics",
+    "repo": "formal-math"
+  },
+  {
+    "owner": "anthropics",
     "repo": "knowledge-work-plugins"
   },
   {
@@ -954,6 +1086,10 @@
   {
     "owner": "apache",
     "repo": "flink"
+  },
+  {
+    "owner": "apache",
+    "repo": "hbase"
   },
   {
     "owner": "apache",
@@ -1012,12 +1148,20 @@
     "repo": "aureuserp"
   },
   {
+    "owner": "avelino",
+    "repo": "awesome-go"
+  },
+  {
     "owner": "axios",
     "repo": "axios"
   },
   {
     "owner": "aydencharles",
     "repo": "onionHEN"
+  },
+  {
+    "owner": "ayghri",
+    "repo": "i-have-adhd"
   },
   {
     "owner": "azahar-emu",
@@ -1144,6 +1288,10 @@
     "repo": "chatwoot"
   },
   {
+    "owner": "chromebrew",
+    "repo": "chromebrew"
+  },
+  {
     "owner": "chthollyphile",
     "repo": "folia-major"
   },
@@ -1236,12 +1384,20 @@
     "repo": "dae"
   },
   {
+    "owner": "daijro",
+    "repo": "camoufox"
+  },
+  {
     "owner": "danbooru",
     "repo": "danbooru"
   },
   {
     "owner": "dani-garcia",
     "repo": "vaultwarden"
+  },
+  {
+    "owner": "danielmiessler",
+    "repo": "LifeOS"
   },
   {
     "owner": "danielmiessler",
@@ -1266,6 +1422,10 @@
   {
     "owner": "datawhalechina",
     "repo": "easy-vibe"
+  },
+  {
+    "owner": "datazip-inc",
+    "repo": "olake-go"
   },
   {
     "owner": "davila7",
@@ -1324,6 +1484,10 @@
     "repo": "docker-agent"
   },
   {
+    "owner": "doctrine",
+    "repo": "dbal"
+  },
+  {
     "owner": "docusealco",
     "repo": "docuseal"
   },
@@ -1380,6 +1544,10 @@
     "repo": "Wallos"
   },
   {
+    "owner": "elviscjn-cjn",
+    "repo": "antigravity-context-viewer"
+  },
+  {
     "owner": "elysia395",
     "repo": "dsh-wallpaper-engine"
   },
@@ -1392,6 +1560,14 @@
     "repo": "emscripten"
   },
   {
+    "owner": "encode",
+    "repo": "httpx"
+  },
+  {
+    "owner": "endoflife-date",
+    "repo": "endoflife.date"
+  },
+  {
     "owner": "envoyproxy",
     "repo": "envoy"
   },
@@ -1402,6 +1578,10 @@
   {
     "owner": "ericrisco",
     "repo": "rsc-harness"
+  },
+  {
+    "owner": "erincatto",
+    "repo": "box3d"
   },
   {
     "owner": "esphome",
@@ -1440,12 +1620,20 @@
     "repo": "evcc"
   },
   {
+    "owner": "eventmachine",
+    "repo": "eventmachine"
+  },
+  {
     "owner": "every-app",
     "repo": "open-seo"
   },
   {
     "owner": "expressjs",
     "repo": "express"
+  },
+  {
+    "owner": "exteraSquad",
+    "repo": "exteraGram"
   },
   {
     "owner": "f3d-app",
@@ -1484,6 +1672,10 @@
     "repo": "firebase-ios-sdk"
   },
   {
+    "owner": "firecrawl",
+    "repo": "firecrawl"
+  },
+  {
     "owner": "firefly-iii",
     "repo": "firefly-iii"
   },
@@ -1506,6 +1698,10 @@
   {
     "owner": "flutter",
     "repo": "flutter"
+  },
+  {
+    "owner": "fluxerapp",
+    "repo": "fluxer"
   },
   {
     "owner": "forem",
@@ -1632,6 +1828,10 @@
     "repo": "glpi"
   },
   {
+    "owner": "go-chi",
+    "repo": "chi"
+  },
+  {
     "owner": "go-gitea",
     "repo": "gitea"
   },
@@ -1662,6 +1862,10 @@
   {
     "owner": "google-gemini",
     "repo": "gemini-cli"
+  },
+  {
+    "owner": "google-gemini",
+    "repo": "gemini-skills"
   },
   {
     "owner": "google-labs-code",
@@ -1704,8 +1908,16 @@
     "repo": "skills"
   },
   {
+    "owner": "googleapis",
+    "repo": "mcp-toolbox"
+  },
+  {
     "owner": "gosom",
     "repo": "google-maps-scraper"
+  },
+  {
+    "owner": "grafana",
+    "repo": "grafana"
   },
   {
     "owner": "grafana",
@@ -1753,6 +1965,10 @@
   },
   {
     "owner": "hashicorp",
+    "repo": "terraform"
+  },
+  {
+    "owner": "hashicorp",
     "repo": "vagrant"
   },
   {
@@ -1770,6 +1986,10 @@
   {
     "owner": "helm",
     "repo": "helm"
+  },
+  {
+    "owner": "henriquesebastiao",
+    "repo": "downtify"
   },
   {
     "owner": "henrygd",
@@ -1818,6 +2038,10 @@
   {
     "owner": "hydra-db",
     "repo": "hydradb"
+  },
+  {
+    "owner": "hyperium",
+    "repo": "hyper"
   },
   {
     "owner": "hypery11",
@@ -1884,12 +2108,20 @@
     "repo": "jenkins"
   },
   {
+    "owner": "jez500",
+    "repo": "pricebuddy"
+  },
+  {
     "owner": "jingyaogong",
     "repo": "minimind"
   },
   {
     "owner": "joomla",
     "repo": "joomla-cms"
+  },
+  {
+    "owner": "jqlang",
+    "repo": "jq"
   },
   {
     "owner": "jqssun",
@@ -1920,6 +2152,10 @@
     "repo": "hyperswitch"
   },
   {
+    "owner": "justshivv",
+    "repo": "Opentune"
+  },
+  {
     "owner": "k2-fsa",
     "repo": "sherpa-onnx"
   },
@@ -1942,6 +2178,10 @@
   {
     "owner": "karatektus",
     "repo": "pl_mail"
+  },
+  {
+    "owner": "karpathy",
+    "repo": "llama2.c"
   },
   {
     "owner": "kdn251",
@@ -1992,6 +2232,10 @@
     "repo": "OpenCreator"
   },
   {
+    "owner": "ktorio",
+    "repo": "ktor"
+  },
+  {
     "owner": "kubernetes",
     "repo": "kubernetes"
   },
@@ -2004,6 +2248,10 @@
     "repo": "DSA-Bootcamp-Java"
   },
   {
+    "owner": "kunkundi",
+    "repo": "crossdesk"
+  },
+  {
     "owner": "kushagrasinghx",
     "repo": "BitChord"
   },
@@ -2014,6 +2262,10 @@
   {
     "owner": "laravel",
     "repo": "prompts"
+  },
+  {
+    "owner": "lbjlaq",
+    "repo": "Antigravity-Manager"
   },
   {
     "owner": "leepokai",
@@ -2034,6 +2286,10 @@
   {
     "owner": "lharries",
     "repo": "whatsapp-mcp"
+  },
+  {
+    "owner": "libgdx",
+    "repo": "libgdx"
   },
   {
     "owner": "librenms",
@@ -2100,6 +2356,10 @@
     "repo": "zlib"
   },
   {
+    "owner": "magento",
+    "repo": "magento2"
+  },
+  {
     "owner": "magnitudedev",
     "repo": "magnitude"
   },
@@ -2110,6 +2370,10 @@
   {
     "owner": "maillab",
     "repo": "cloud-mail"
+  },
+  {
+    "owner": "majidmanzarpour",
+    "repo": "threejs-game-skills"
   },
   {
     "owner": "makecindy",
@@ -2158,6 +2422,10 @@
   {
     "owner": "meshcore-dev",
     "repo": "MeshCore"
+  },
+  {
+    "owner": "meshery",
+    "repo": "meshery"
   },
   {
     "owner": "meta",
@@ -2228,6 +2496,10 @@
     "repo": "OpenMausBot"
   },
   {
+    "owner": "mjmirza",
+    "repo": "app-store-compliance"
+  },
+  {
     "owner": "mksglu",
     "repo": "context-mode"
   },
@@ -2238,6 +2510,10 @@
   {
     "owner": "mnfst",
     "repo": "awesome-free-llm-apis"
+  },
+  {
+    "owner": "mobile-dev-inc",
+    "repo": "Maestro"
   },
   {
     "owner": "mobile-next",
@@ -2274,6 +2550,10 @@
   {
     "owner": "mpv-player",
     "repo": "mpv"
+  },
+  {
+    "owner": "mrdoob",
+    "repo": "three.js"
   },
   {
     "owner": "mudler",
@@ -2326,6 +2606,10 @@
   {
     "owner": "neutraltone",
     "repo": "awesome-stock-resources"
+  },
+  {
+    "owner": "newo-ether",
+    "repo": "Agora"
   },
   {
     "owner": "nextcloud",
@@ -2428,6 +2712,10 @@
     "repo": "openemr"
   },
   {
+    "owner": "opengeos",
+    "repo": "GeoLibre"
+  },
+  {
     "owner": "openjdk",
     "repo": "jdk"
   },
@@ -2454,6 +2742,10 @@
   {
     "owner": "openssl",
     "repo": "openssl"
+  },
+  {
+    "owner": "openstreetmap",
+    "repo": "openstreetmap-website"
   },
   {
     "owner": "opentoonz",
@@ -2552,6 +2844,14 @@
     "repo": "php-src"
   },
   {
+    "owner": "phpmyadmin",
+    "repo": "phpmyadmin"
+  },
+  {
+    "owner": "pimcore",
+    "repo": "pimcore"
+  },
+  {
     "owner": "pingdotgg",
     "repo": "t3code"
   },
@@ -2582,6 +2882,14 @@
   {
     "owner": "poteto",
     "repo": "hiring-without-whiteboards"
+  },
+  {
+    "owner": "pppscn",
+    "repo": "SmsForwarder"
+  },
+  {
+    "owner": "prisma",
+    "repo": "orm"
   },
   {
     "owner": "prometheus",
@@ -2860,6 +3168,10 @@
     "repo": "spacedrive"
   },
   {
+    "owner": "spf13",
+    "repo": "viper"
+  },
+  {
     "owner": "spree",
     "repo": "spree"
   },
@@ -2956,6 +3268,10 @@
     "repo": "Portable-Local-Studio"
   },
   {
+    "owner": "telegramdesktop",
+    "repo": "tdesktop"
+  },
+  {
     "owner": "tensorflow",
     "repo": "tensorflow"
   },
@@ -3012,8 +3328,16 @@
     "repo": "openhuman"
   },
   {
+    "owner": "tlaplus",
+    "repo": "tlaplus"
+  },
+  {
     "owner": "tldraw",
     "repo": "tldraw"
+  },
+  {
+    "owner": "tmm1",
+    "repo": "rbtrace"
   },
   {
     "owner": "tmux",
@@ -3022,6 +3346,10 @@
   {
     "owner": "tobi",
     "repo": "qmd"
+  },
+  {
+    "owner": "toeverything",
+    "repo": "AFFiNE"
   },
   {
     "owner": "tokio-rs",
@@ -3044,6 +3372,10 @@
     "repo": "tr4mpass"
   },
   {
+    "owner": "traccar",
+    "repo": "traccar"
+  },
+  {
     "owner": "tradermonty",
     "repo": "claude-trading-skills"
   },
@@ -3054,6 +3386,10 @@
   {
     "owner": "trinodb",
     "repo": "trino"
+  },
+  {
+    "owner": "trpc",
+    "repo": "trpc"
   },
   {
     "owner": "trufflesecurity",
@@ -3208,12 +3544,20 @@
     "repo": "Unciv"
   },
   {
+    "owner": "yc-software",
+    "repo": "qm"
+  },
+  {
     "owner": "yikart",
     "repo": "AiToEarn"
   },
   {
     "owner": "ys-ll",
     "repo": "uniterm"
+  },
+  {
+    "owner": "yuaotian",
+    "repo": "antigravity-proxy"
   },
   {
     "owner": "yuliskov",
@@ -3252,6 +3596,10 @@
     "repo": "FluxDown"
   },
   {
+    "owner": "zeux",
+    "repo": "meshoptimizer"
+  },
+  {
     "owner": "zhouxiaoka",
     "repo": "autoclip"
   },
@@ -3262,5 +3610,9 @@
   {
     "owner": "zitadel",
     "repo": "zitadel"
+  },
+  {
+    "owner": "zzet",
+    "repo": "gortex"
   }
 ]
