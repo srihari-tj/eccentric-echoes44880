@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "captured_at": "2026-12-05T15:43:40.269Z",
+  "captured_at": "2026-12-06T00:13:00.699Z",
   "overall": [
     {
       "owner": "anthropics",
@@ -64,10 +64,6 @@
       {
         "owner": "greensock",
         "repo": "GSAP"
-      },
-      {
-        "owner": "elviscjn-cjn",
-        "repo": "antigravity-context-viewer"
       },
       {
         "owner": "yuaotian",
@@ -674,10 +670,6 @@
       {
         "owner": "mastodon",
         "repo": "mastodon"
-      },
-      {
-        "owner": "antiwork",
-        "repo": "gumroad"
       },
       {
         "owner": "Homebrew",
