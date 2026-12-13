@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "captured_at": "2026-12-12T22:20:25.304Z",
+  "captured_at": "2026-12-13T07:36:25.701Z",
   "overall": [
     {
       "owner": "magnitudedev",
@@ -260,6 +260,10 @@
       {
         "owner": "Wan-Video",
         "repo": "Wan2.2"
+      },
+      {
+        "owner": "MaryCache",
+        "repo": "imozuru"
       }
     ],
     "go": [
@@ -780,6 +784,10 @@
       {
         "owner": "justshivv",
         "repo": "Opentune"
+      },
+      {
+        "owner": "ravindu644",
+        "repo": "Droidspaces-OSS"
       },
       {
         "owner": "aquamarine5",
