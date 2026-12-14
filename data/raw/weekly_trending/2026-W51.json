@@ -1,0 +1,826 @@
+{
+  "week": "2026-W51",
+  "captured_at": "2026-12-14T07:50:04.577Z",
+  "overall": [
+    {
+      "owner": "magnitudedev",
+      "repo": "magnitude"
+    },
+    {
+      "owner": "RinDig",
+      "repo": "icm-architect"
+    },
+    {
+      "owner": "langbot-app",
+      "repo": "LangBot"
+    },
+    {
+      "owner": "mksglu",
+      "repo": "context-mode"
+    },
+    {
+      "owner": "jesdga95",
+      "repo": "basalt"
+    },
+    {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon"
+    },
+    {
+      "owner": "thesysdev",
+      "repo": "openui"
+    },
+    {
+      "owner": "Niko1221",
+      "repo": "Strata"
+    },
+    {
+      "owner": "koala73",
+      "repo": "worldmonitor"
+    },
+    {
+      "owner": "stablyai",
+      "repo": "orca"
+    },
+    {
+      "owner": "andrewyng",
+      "repo": "openworker"
+    },
+    {
+      "owner": "PurpleDoubleD",
+      "repo": "locally-uncensored"
+    },
+    {
+      "owner": "Infisical",
+      "repo": "infisical"
+    },
+    {
+      "owner": "unslothai",
+      "repo": "unsloth"
+    },
+    {
+      "owner": "jackwener",
+      "repo": "OpenCLI"
+    },
+    {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md"
+    },
+    {
+      "owner": "hindsightai",
+      "repo": "hindsight"
+    },
+    {
+      "owner": "jundot",
+      "repo": "omlx"
+    },
+    {
+      "owner": "tt-a1i",
+      "repo": "archify"
+    }
+  ],
+  "by_language": {
+    "javascript": [
+      {
+        "owner": "mksglu",
+        "repo": "context-mode"
+      },
+      {
+        "owner": "jackwener",
+        "repo": "OpenCLI"
+      },
+      {
+        "owner": "tt-a1i",
+        "repo": "archify"
+      },
+      {
+        "owner": "DietrichGebert",
+        "repo": "ponytail"
+      },
+      {
+        "owner": "prettier",
+        "repo": "prettier"
+      },
+      {
+        "owner": "serhii-londar",
+        "repo": "open-source-mac-os-apps"
+      },
+      {
+        "owner": "projectdiscovery",
+        "repo": "nuclei-templates"
+      },
+      {
+        "owner": "affaan-m",
+        "repo": "ECC"
+      },
+      {
+        "owner": "coreyhaines31",
+        "repo": "marketingskills"
+      },
+      {
+        "owner": "microsoft",
+        "repo": "Web-Dev-For-Beginners"
+      },
+      {
+        "owner": "InukaAsith",
+        "repo": "TwinDesk"
+      }
+    ],
+    "typescript": [
+      {
+        "owner": "thesysdev",
+        "repo": "openui"
+      },
+      {
+        "owner": "koala73",
+        "repo": "worldmonitor"
+      },
+      {
+        "owner": "stablyai",
+        "repo": "orca"
+      },
+      {
+        "owner": "PurpleDoubleD",
+        "repo": "locally-uncensored"
+      },
+      {
+        "owner": "Infisical",
+        "repo": "infisical"
+      },
+      {
+        "owner": "ruvnet",
+        "repo": "ruflo"
+      },
+      {
+        "owner": "ahmedkhaleel2004",
+        "repo": "gitdiagram"
+      },
+      {
+        "owner": "genspark-ai",
+        "repo": "genoffice"
+      },
+      {
+        "owner": "THU-MAIC",
+        "repo": "OpenMAIC"
+      },
+      {
+        "owner": "garrytan",
+        "repo": "gstack"
+      },
+      {
+        "owner": "BytePioneer-AI",
+        "repo": "codex-host"
+      },
+      {
+        "owner": "bookorbit",
+        "repo": "bookorbit"
+      },
+      {
+        "owner": "honojs",
+        "repo": "hono"
+      },
+      {
+        "owner": "ArnasDon",
+        "repo": "wacrm"
+      },
+      {
+        "owner": "fluxerapp",
+        "repo": "fluxer"
+      },
+      {
+        "owner": "twobirdsfly",
+        "repo": "Hentai-Park"
+      },
+      {
+        "owner": "laravel",
+        "repo": "rust"
+      },
+      {
+        "owner": "cursor",
+        "repo": "plugins"
+      },
+      {
+        "owner": "iptv-org",
+        "repo": "iptv"
+      },
+      {
+        "owner": "croffasia",
+        "repo": "itsaplan"
+      }
+    ],
+    "python": [
+      {
+        "owner": "RinDig",
+        "repo": "icm-architect"
+      },
+      {
+        "owner": "langbot-app",
+        "repo": "LangBot"
+      },
+      {
+        "owner": "BitterSecurity",
+        "repo": "Decepticon"
+      },
+      {
+        "owner": "andrewyng",
+        "repo": "openworker"
+      },
+      {
+        "owner": "unslothai",
+        "repo": "unsloth"
+      },
+      {
+        "owner": "hindsightai",
+        "repo": "hindsight"
+      },
+      {
+        "owner": "jundot",
+        "repo": "omlx"
+      },
+      {
+        "owner": "ethanplusai",
+        "repo": "sellbird"
+      },
+      {
+        "owner": "NousResearch",
+        "repo": "hermes-agent"
+      },
+      {
+        "owner": "forcedotcom",
+        "repo": "sf-skills"
+      },
+      {
+        "owner": "microsoft",
+        "repo": "agent-framework"
+      },
+      {
+        "owner": "MaryCache",
+        "repo": "imozuru"
+      },
+      {
+        "owner": "elder-plinius",
+        "repo": "OBLITERATUS"
+      },
+      {
+        "owner": "Wan-Video",
+        "repo": "Wan2.2"
+      },
+      {
+        "owner": "ayghri",
+        "repo": "i-have-adhd"
+      },
+      {
+        "owner": "google-gemini",
+        "repo": "gemini-skills"
+      },
+      {
+        "owner": "MervinPraison",
+        "repo": "PraisonAI"
+      },
+      {
+        "owner": "KKKKhazix",
+        "repo": "khazix-skills"
+      },
+      {
+        "owner": "karpathy",
+        "repo": "autoresearch"
+      }
+    ],
+    "go": [
+      {
+        "owner": "rancher",
+        "repo": "rancher"
+      },
+      {
+        "owner": "fluxcd",
+        "repo": "flux2"
+      },
+      {
+        "owner": "GopeedLab",
+        "repo": "gopeed"
+      },
+      {
+        "owner": "avelino",
+        "repo": "awesome-go"
+      },
+      {
+        "owner": "prometheus",
+        "repo": "prometheus"
+      },
+      {
+        "owner": "grafana",
+        "repo": "loki"
+      },
+      {
+        "owner": "istio",
+        "repo": "istio"
+      },
+      {
+        "owner": "helm",
+        "repo": "helm"
+      },
+      {
+        "owner": "d2lang",
+        "repo": "d2"
+      },
+      {
+        "owner": "goharbor",
+        "repo": "harbor"
+      },
+      {
+        "owner": "Asymptote-Labs",
+        "repo": "agent-beacon"
+      },
+      {
+        "owner": "ollama",
+        "repo": "ollama"
+      },
+      {
+        "owner": "grafana",
+        "repo": "grafana"
+      },
+      {
+        "owner": "pocket-id",
+        "repo": "pocket-id"
+      },
+      {
+        "owner": "Armur-Ai",
+        "repo": "Pentest-Swarm-AI"
+      },
+      {
+        "owner": "k3s-io",
+        "repo": "k3s"
+      },
+      {
+        "owner": "mostlygeek",
+        "repo": "llama-swap"
+      },
+      {
+        "owner": "syncthing",
+        "repo": "syncthing"
+      },
+      {
+        "owner": "egoist",
+        "repo": "mygo"
+      },
+      {
+        "owner": "TecharoHQ",
+        "repo": "anubis"
+      },
+      {
+        "owner": "charmbracelet",
+        "repo": "crush"
+      }
+    ],
+    "rust": [
+      {
+        "owner": "magnitudedev",
+        "repo": "magnitude"
+      },
+      {
+        "owner": "rustdesk",
+        "repo": "rustdesk"
+      },
+      {
+        "owner": "juspay",
+        "repo": "hyperswitch"
+      },
+      {
+        "owner": "grapedjuice",
+        "repo": "ytm-rs"
+      },
+      {
+        "owner": "zed-industries",
+        "repo": "gpui"
+      },
+      {
+        "owner": "GeorgeXie2333",
+        "repo": "usque-app"
+      },
+      {
+        "owner": "Ray-lea",
+        "repo": "Argus"
+      },
+      {
+        "owner": "dmtrKovalenko",
+        "repo": "fframes"
+      },
+      {
+        "owner": "flectar",
+        "repo": "mail"
+      },
+      {
+        "owner": "trycua",
+        "repo": "cua"
+      },
+      {
+        "owner": "steelbrain",
+        "repo": "reims-vgpu"
+      },
+      {
+        "owner": "laravel",
+        "repo": "rust-framework"
+      },
+      {
+        "owner": "xai-org",
+        "repo": "x-algorithm"
+      }
+    ],
+    "java": [
+      {
+        "owner": "elastic",
+        "repo": "elasticsearch"
+      },
+      {
+        "owner": "conductor-oss",
+        "repo": "conductor"
+      },
+      {
+        "owner": "PaperMC",
+        "repo": "Paper"
+      },
+      {
+        "owner": "TeamNewPipe",
+        "repo": "NewPipe"
+      },
+      {
+        "owner": "LiteLDev",
+        "repo": "LeviLauncher-Android"
+      },
+      {
+        "owner": "apache",
+        "repo": "cassandra"
+      },
+      {
+        "owner": "SeleniumHQ",
+        "repo": "selenium"
+      },
+      {
+        "owner": "NotHarshhaa",
+        "repo": "DevOps-Projects"
+      },
+      {
+        "owner": "apache",
+        "repo": "kafka"
+      },
+      {
+        "owner": "bazelbuild",
+        "repo": "bazel"
+      },
+      {
+        "owner": "apache",
+        "repo": "iceberg"
+      },
+      {
+        "owner": "ghorbelhamdi",
+        "repo": "buddy-android"
+      },
+      {
+        "owner": "comet-ml",
+        "repo": "opik"
+      },
+      {
+        "owner": "TelegramMessenger",
+        "repo": "Telegram-Android"
+      }
+    ],
+    "c++": [
+      {
+        "owner": "jesdga95",
+        "repo": "basalt"
+      },
+      {
+        "owner": "Niko1221",
+        "repo": "Strata"
+      },
+      {
+        "owner": "bitcoin",
+        "repo": "bitcoin"
+      },
+      {
+        "owner": "incoai",
+        "repo": "splash"
+      },
+      {
+        "owner": "hrydgard",
+        "repo": "ppsspp"
+      },
+      {
+        "owner": "dragonflydb",
+        "repo": "dragonfly"
+      },
+      {
+        "owner": "zeux",
+        "repo": "meshoptimizer"
+      },
+      {
+        "owner": "noctalia-dev",
+        "repo": "umbriel"
+      },
+      {
+        "owner": "FreeCAD",
+        "repo": "FreeCAD"
+      },
+      {
+        "owner": "lemonade-sdk",
+        "repo": "lemonade"
+      },
+      {
+        "owner": "imputnet",
+        "repo": "helium"
+      },
+      {
+        "owner": "TokisanGames",
+        "repo": "Terrain3D"
+      },
+      {
+        "owner": "jrouwe",
+        "repo": "JoltPhysics"
+      },
+      {
+        "owner": "jimmgreen",
+        "repo": "pulse"
+      },
+      {
+        "owner": "official-stockfish",
+        "repo": "Stockfish"
+      }
+    ],
+    "c": [
+      {
+        "owner": "facebookincubator",
+        "repo": "muse-gadget-sdk"
+      },
+      {
+        "owner": "microsoft",
+        "repo": "PowerToys"
+      },
+      {
+        "owner": "openwrt",
+        "repo": "openwrt"
+      },
+      {
+        "owner": "micropython",
+        "repo": "micropython"
+      },
+      {
+        "owner": "Gamer92000",
+        "repo": "echo-dot-assist"
+      },
+      {
+        "owner": "bol-van",
+        "repo": "zapret2"
+      },
+      {
+        "owner": "optiscaler",
+        "repo": "OptiScaler"
+      },
+      {
+        "owner": "stackia",
+        "repo": "rtp2httpd"
+      },
+      {
+        "owner": "duixcom",
+        "repo": "Duix-Avatar"
+      },
+      {
+        "owner": "luka-dev",
+        "repo": "mib2q-carplay-rgi"
+      },
+      {
+        "owner": "effekseer",
+        "repo": "Effekseer"
+      }
+    ],
+    "php": [
+      {
+        "owner": "nextcloud",
+        "repo": "server"
+      },
+      {
+        "owner": "monicahq",
+        "repo": "monica"
+      },
+      {
+        "owner": "symfony",
+        "repo": "symfony"
+      },
+      {
+        "owner": "lizhipay",
+        "repo": "acg-faka"
+      },
+      {
+        "owner": "firefly-iii",
+        "repo": "firefly-iii"
+      },
+      {
+        "owner": "openemr",
+        "repo": "openemr"
+      },
+      {
+        "owner": "filamentphp",
+        "repo": "filament"
+      },
+      {
+        "owner": "MISP",
+        "repo": "MISP"
+      },
+      {
+        "owner": "grokability",
+        "repo": "snipe-it"
+      },
+      {
+        "owner": "freescout-help-desk",
+        "repo": "freescout"
+      },
+      {
+        "owner": "ChurchCRM",
+        "repo": "CRM"
+      },
+      {
+        "owner": "DataDog",
+        "repo": "dd-trace-php"
+      },
+      {
+        "owner": "metadist",
+        "repo": "synaplan"
+      },
+      {
+        "owner": "WordPress",
+        "repo": "ai"
+      },
+      {
+        "owner": "invoiceninja",
+        "repo": "invoiceninja"
+      },
+      {
+        "owner": "WordPress",
+        "repo": "wordpress-develop"
+      },
+      {
+        "owner": "aureuserp",
+        "repo": "aureuserp"
+      },
+      {
+        "owner": "krayin",
+        "repo": "laravel-crm"
+      },
+      {
+        "owner": "PHP-CS-Fixer",
+        "repo": "PHP-CS-Fixer"
+      },
+      {
+        "owner": "silverstripe",
+        "repo": "silverstripe-framework"
+      },
+      {
+        "owner": "vimeo",
+        "repo": "psalm"
+      },
+      {
+        "owner": "bagisto",
+        "repo": "bagisto"
+      },
+      {
+        "owner": "craftcms",
+        "repo": "cms"
+      },
+      {
+        "owner": "relaticle",
+        "repo": "relaticle"
+      },
+      {
+        "owner": "Automattic",
+        "repo": "jetpack"
+      }
+    ],
+    "ruby": [
+      {
+        "owner": "Homebrew",
+        "repo": "homebrew-cask"
+      },
+      {
+        "owner": "ruby",
+        "repo": "ruby"
+      },
+      {
+        "owner": "DataDog",
+        "repo": "dd-trace-rb"
+      },
+      {
+        "owner": "discourse",
+        "repo": "discourse"
+      },
+      {
+        "owner": "docusealco",
+        "repo": "docuseal"
+      },
+      {
+        "owner": "opf",
+        "repo": "openproject"
+      },
+      {
+        "owner": "github-linguist",
+        "repo": "linguist"
+      },
+      {
+        "owner": "mastodon",
+        "repo": "mastodon"
+      },
+      {
+        "owner": "dependabot",
+        "repo": "dependabot-core"
+      },
+      {
+        "owner": "Freika",
+        "repo": "dawarich"
+      },
+      {
+        "owner": "rapid7",
+        "repo": "metasploit-framework"
+      },
+      {
+        "owner": "citation-style-language",
+        "repo": "styles"
+      },
+      {
+        "owner": "ruby",
+        "repo": "gem_rbs_collection"
+      },
+      {
+        "owner": "forem",
+        "repo": "forem"
+      },
+      {
+        "owner": "onetimesecret",
+        "repo": "onetimesecret"
+      },
+      {
+        "owner": "DataDog",
+        "repo": "datadog-api-client-ruby"
+      },
+      {
+        "owner": "chromebrew",
+        "repo": "chromebrew"
+      },
+      {
+        "owner": "rails-api",
+        "repo": "active_model_serializers"
+      },
+      {
+        "owner": "hackclub",
+        "repo": "hcb"
+      }
+    ],
+    "kotlin": [
+      {
+        "owner": "sudiptacmd",
+        "repo": "homedroid"
+      },
+      {
+        "owner": "realidkroo",
+        "repo": "Mochy-Music"
+      },
+      {
+        "owner": "SimonSchubert",
+        "repo": "omalauncher"
+      },
+      {
+        "owner": "LUC4N3X",
+        "repo": "Levyra-deepsound"
+      },
+      {
+        "owner": "rushiranpise",
+        "repo": "Shizuku-Next"
+      },
+      {
+        "owner": "RikkaApps",
+        "repo": "Shizuku"
+      },
+      {
+        "owner": "aquamarine5",
+        "repo": "ChaoxingSignFaker"
+      },
+      {
+        "owner": "pppscn",
+        "repo": "SmsForwarder"
+      },
+      {
+        "owner": "recloudstream",
+        "repo": "cloudstream"
+      },
+      {
+        "owner": "Mahmud0808",
+        "repo": "TeleDrive"
+      },
+      {
+        "owner": "google-ai-edge",
+        "repo": "gallery"
+      },
+      {
+        "owner": "kushagrasinghx",
+        "repo": "BitChord"
+      }
+    ]
+  }
+}
