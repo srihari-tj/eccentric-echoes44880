@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "captured_at": "2026-12-19T12:22:42.939Z",
+  "captured_at": "2026-12-19T21:27:46.753Z",
   "overall": [
     {
       "owner": "BitterSecurity",
@@ -538,6 +538,10 @@
         "repo": "recastnavigation"
       },
       {
+        "owner": "deepseek-ai",
+        "repo": "3FS"
+      },
+      {
         "owner": "google-ai-edge",
         "repo": "LiteRT"
       },
@@ -562,6 +566,10 @@
       {
         "owner": "meta",
         "repo": "muse-gadget-sdk"
+      },
+      {
+        "owner": "iranl",
+        "repo": "harmony-ng"
       },
       {
         "owner": "daijro",
