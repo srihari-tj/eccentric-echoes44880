@@ -8,6 +8,10 @@
     "repo": "nginx-ui"
   },
   {
+    "owner": "0xShug0",
+    "repo": "audio.cpp"
+  },
+  {
     "owner": "2dust",
     "repo": "v2rayNG"
   },
@@ -100,10 +104,6 @@
     "repo": "ScopeSentry"
   },
   {
-    "owner": "BaaRai",
-    "repo": "ARTEX"
-  },
-  {
     "owner": "Bennettxai",
     "repo": "FounderOS"
   },
@@ -140,10 +140,6 @@
     "repo": "Cybersecurity-Projects"
   },
   {
-    "owner": "CherryHQ",
-    "repo": "cherry-studio"
-  },
-  {
     "owner": "Chethan616",
     "repo": "ClearPDF"
   },
@@ -162,10 +158,6 @@
   {
     "owner": "ClickHouse",
     "repo": "ClickHouse"
-  },
-  {
-    "owner": "ClickHouse",
-    "repo": "clickhouse-java"
   },
   {
     "owner": "CloakHQ",
@@ -276,6 +268,10 @@
     "repo": "openGym"
   },
   {
+    "owner": "ESPARGOS",
+    "repo": "esp-sdr"
+  },
+  {
     "owner": "EasyCorp",
     "repo": "EasyAdminBundle"
   },
@@ -328,10 +324,6 @@
     "repo": "FreeCAD"
   },
   {
-    "owner": "FreeRDP",
-    "repo": "FreeRDP"
-  },
-  {
     "owner": "Freika",
     "repo": "dawarich"
   },
@@ -376,10 +368,6 @@
     "repo": "modern-web-guidance-src"
   },
   {
-    "owner": "GoogleCloudPlatform",
-    "repo": "scion"
-  },
-  {
     "owner": "GopeedLab",
     "repo": "gopeed"
   },
@@ -398,6 +386,10 @@
   {
     "owner": "HMCL-dev",
     "repo": "HMCL"
+  },
+  {
+    "owner": "HaD0Yun",
+    "repo": "CozyClay"
   },
   {
     "owner": "HakanSeven12",
@@ -442,6 +434,10 @@
   {
     "owner": "HunxByts",
     "repo": "GhostTrack"
+  },
+  {
+    "owner": "HuskerMinion",
+    "repo": "techo5"
   },
   {
     "owner": "IRNova",
@@ -636,10 +632,6 @@
     "repo": "dsh-infinite-gen-5"
   },
   {
-    "owner": "MiniMax-AI",
-    "repo": "minimax-code"
-  },
-  {
     "owner": "ModernRelay",
     "repo": "omnigraph"
   },
@@ -682,6 +674,10 @@
   {
     "owner": "NVIDIA",
     "repo": "cuda-rust"
+  },
+  {
+    "owner": "NVIDIA",
+    "repo": "physicsnemo"
   },
   {
     "owner": "NapNeko",
@@ -762,10 +758,6 @@
   {
     "owner": "PHP-CS-Fixer",
     "repo": "PHP-CS-Fixer"
-  },
-  {
-    "owner": "PHPMailer",
-    "repo": "PHPMailer"
   },
   {
     "owner": "PHPOffice",
@@ -1016,10 +1008,6 @@
     "repo": "AIOStreams"
   },
   {
-    "owner": "VirtualBox",
-    "repo": "virtualbox"
-  },
-  {
     "owner": "Vita3K",
     "repo": "Vita3K"
   },
@@ -1114,6 +1102,10 @@
   {
     "owner": "acidanthera",
     "repo": "OpenCorePkg"
+  },
+  {
+    "owner": "activeadmin",
+    "repo": "activeadmin"
   },
   {
     "owner": "addyosmani",
@@ -1221,10 +1213,6 @@
   },
   {
     "owner": "anomalyco",
-    "repo": "models.dev"
-  },
-  {
-    "owner": "anomalyco",
     "repo": "opencode"
   },
   {
@@ -1254,6 +1242,10 @@
   {
     "owner": "antiwork",
     "repo": "gumroad"
+  },
+  {
+    "owner": "antoniaci",
+    "repo": "blackbird"
   },
   {
     "owner": "apache",
@@ -1322,6 +1314,10 @@
   {
     "owner": "argoproj",
     "repo": "argo-cd"
+  },
+  {
+    "owner": "argoproj",
+    "repo": "argo-workflows"
   },
   {
     "owner": "arjun988",
@@ -1640,6 +1636,10 @@
     "repo": "dae"
   },
   {
+    "owner": "dagucloud",
+    "repo": "dagu"
+  },
+  {
     "owner": "daijro",
     "repo": "camoucat"
   },
@@ -1750,6 +1750,10 @@
   {
     "owner": "dmtrKovalenko",
     "repo": "fframes"
+  },
+  {
+    "owner": "dnshe",
+    "repo": "DNSHE-FreeDomains"
   },
   {
     "owner": "docker",
@@ -1874,6 +1878,10 @@
   {
     "owner": "espocrm",
     "repo": "espocrm"
+  },
+  {
+    "owner": "espressif",
+    "repo": "esp-drone"
   },
   {
     "owner": "espressif",
@@ -2072,6 +2080,10 @@
     "repo": "arcane"
   },
   {
+    "owner": "getopenpost",
+    "repo": "openpost"
+  },
+  {
     "owner": "ggml-org",
     "repo": "ggml"
   },
@@ -2208,6 +2220,10 @@
     "repo": "stitch-skills"
   },
   {
+    "owner": "google-research",
+    "repo": "harness2"
+  },
+  {
     "owner": "google",
     "repo": "agentmesh"
   },
@@ -2246,10 +2262,6 @@
   {
     "owner": "googleapis",
     "repo": "mcp-toolbox"
-  },
-  {
-    "owner": "googlecolab",
-    "repo": "colab-mcp"
   },
   {
     "owner": "gosom",
@@ -2340,6 +2352,10 @@
     "repo": "beszel"
   },
   {
+    "owner": "henrypp",
+    "repo": "memreduct"
+  },
+  {
     "owner": "herdrdev",
     "repo": "herdr"
   },
@@ -2428,6 +2444,10 @@
     "repo": "java-design-patterns"
   },
   {
+    "owner": "impin2rex",
+    "repo": "Laya"
+  },
+  {
     "owner": "imputnet",
     "repo": "helium"
   },
@@ -2448,14 +2468,6 @@
     "repo": "iptv"
   },
   {
-    "owner": "iranl",
-    "repo": "harmony-ng"
-  },
-  {
-    "owner": "is-a-dev",
-    "repo": "register"
-  },
-  {
     "owner": "istio",
     "repo": "istio"
   },
@@ -2466,10 +2478,6 @@
   {
     "owner": "jackwener",
     "repo": "OpenCLI"
-  },
-  {
-    "owner": "jaegertracing",
-    "repo": "jaeger"
   },
   {
     "owner": "jakubkrehel",
@@ -2648,6 +2656,10 @@
     "repo": "koharu"
   },
   {
+    "owner": "konvajs",
+    "repo": "konva"
+  },
+  {
     "owner": "krahets",
     "repo": "hello-algo"
   },
@@ -2734,6 +2746,10 @@
   {
     "owner": "librenms",
     "repo": "librenms"
+  },
+  {
+    "owner": "libsdl-org",
+    "repo": "SDL"
   },
   {
     "owner": "lightseekorg",
@@ -2826,10 +2842,6 @@
   {
     "owner": "makecindy",
     "repo": "cindy"
-  },
-  {
-    "owner": "man-group",
-    "repo": "ArcticDB"
   },
   {
     "owner": "martin-olivier",
@@ -2964,6 +2976,10 @@
     "repo": "OpenMausBot"
   },
   {
+    "owner": "milvus-io",
+    "repo": "milvus"
+  },
+  {
     "owner": "mksglu",
     "repo": "context-mode"
   },
@@ -3018,10 +3034,6 @@
   {
     "owner": "mozilla-ai",
     "repo": "llamafile"
-  },
-  {
-    "owner": "mozilla-firefox",
-    "repo": "firefox"
   },
   {
     "owner": "mpv-player",
@@ -3170,6 +3182,10 @@
   {
     "owner": "open-gsd",
     "repo": "gsd-core"
+  },
+  {
+    "owner": "open-metadata",
+    "repo": "OpenMetadata"
   },
   {
     "owner": "open-quantum-safe",
@@ -3888,6 +3904,10 @@
     "repo": "openhuman"
   },
   {
+    "owner": "tlaplus",
+    "repo": "tlaplus"
+  },
+  {
     "owner": "tldraw",
     "repo": "tldraw"
   },
@@ -4074,10 +4094,6 @@
   {
     "owner": "we-promise",
     "repo": "sure"
-  },
-  {
-    "owner": "weave-os",
-    "repo": "router"
   },
   {
     "owner": "willfaust",
